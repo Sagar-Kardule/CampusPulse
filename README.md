@@ -1,2 +1,2 @@
 # CampusPulse
-CampusPulse autonomous workflow
+CampusPulse Autonomous Workflow
